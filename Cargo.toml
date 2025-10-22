@@ -1,0 +1,12 @@
+[package]
+name = "sakura-fmo-rs"
+version = "0.1.0"
+edition = "2024"
+authors = [ "tukinami seika" ]
+license = "MIT"
+readme = "README.md"
+description = "A library for `SakuraFMO`."
+
+[dependencies]
+encoding = "0.2.33"
+windows = { version = "0.62.2", features = ["Win32_Globalization", "Win32_System_Memory"] }
